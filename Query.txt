@@ -1,0 +1,15 @@
+CREATE TABLE Account(
+  Account_Id INT PRIMARY KEY, 
+  Customer_Name VARCHAR(50),
+  Account_Type VARCHAR(50),
+  Balance NUMBER(10,2),
+  Branch_Name VARCHAR(20)
+);
+
+INSERT INTO Account VALUES
+- (101,'Alic Sharma','Saving', 50000.00, 'Delhi');
+- (102,'Ravi Kumar','Current', 120000.00,'Mumbai');
+- (103,'Sonia Mehta','Saving',75000.00,'Chennai');
+- (104,'Arjun Singh','Current',30000.00,'Delhi');
+- (105,'Priya Das', 'Savings',62000.00, 'Bangalore');
+
